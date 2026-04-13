@@ -1,0 +1,23 @@
+# Core
+opencv-python>=4.8.0
+numpy>=1.24.0
+scipy>=1.11.0
+
+# YOLO detection (downloads public weights on first run)
+# Pin torch + torchvision together. A loose torch range lets pip upgrade to 2.11+
+# with torchvision 0.26, which failed on some Windows installs and left broken packages.
+torch==2.9.1
+torchvision==0.24.1
+ultralytics>=8.0.0,<9
+
+# Optional – GPU-accelerated inference (uncomment if you have CUDA)
+# opencv-contrib-python>=4.8.0   # includes extra trackers (CSRT, KCF, etc.)
+
+# Optional – DeepSORT integration
+# torch>=2.0.0
+# torchvision>=0.15.0
+# deep-sort-realtime>=1.3.2
+
+# Dev / notebook
+# matplotlib>=3.7.0
+# jupyterlab>=4.0.0
