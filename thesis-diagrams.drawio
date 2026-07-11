@@ -1,0 +1,321 @@
+<mxfile host="app.diagrams.net" agent="generate_drawio.py" pages="4">
+  <diagram id="fig01" name="الشكل (1) — المخطط المعماري للنظام">
+    <mxGraphModel dx="613" dy="432" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Times New Roman;fontSize=14;fontStyle=1;direction=rtl;" value="المخطط المعماري لمكوّنات نظام اكتشاف وتتبع الأجسام المتحركة" vertex="1">
+          <mxGeometry height="30" width="660" x="80" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="l1" parent="1" style="swimlane;html=1;startSize=28;fillColor=#F7F7F7;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;fontStyle=1;direction=rtl;" value="طبقة الإدخال" vertex="1">
+          <mxGeometry height="70" width="660" x="80" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" parent="l1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;direction=rtl;align=center;" value="كاميرا ويب / ملف فيديو" vertex="1">
+          <mxGeometry height="30" width="620" x="20" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="l3" parent="1" style="swimlane;html=1;startSize=28;fillColor=#F7F7F7;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;fontStyle=1;direction=rtl;" value="طبقة الاقتناء" vertex="1">
+          <mxGeometry height="70" width="660" x="80" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" parent="l3" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;direction=rtl;align=center;" value="قراءة الإطارات وتجهيز مصدر الفيديو (OpenCV)" vertex="1">
+          <mxGeometry height="30" width="620" x="20" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="l5" parent="1" style="swimlane;html=1;startSize=28;fillColor=#F7F7F7;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;fontStyle=1;direction=rtl;" value="طبقة الاكتشاف" vertex="1">
+          <mxGeometry height="70" width="660" x="80" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" parent="l5" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;direction=rtl;align=center;" value="YOLOv8&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="620" x="20" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="l7" parent="1" style="swimlane;html=1;startSize=28;fillColor=#F7F7F7;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;fontStyle=1;direction=rtl;" value="طبقة التتبع" vertex="1">
+          <mxGeometry height="80" width="660" x="80" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" parent="l7" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;direction=rtl;align=center;" value="مرشح كالمان + الخوارزمية المجرية + تحليل اللون والشكل" vertex="1">
+          <mxGeometry height="30" width="620" x="20" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="l9" parent="1" style="swimlane;html=1;startSize=28;fillColor=#F7F7F7;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;fontStyle=1;direction=rtl;" value="طبقة العرض" vertex="1">
+          <mxGeometry height="70" width="660" x="80" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" parent="l9" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;direction=rtl;align=center;" value="رسم الحدود، التسميات، ومؤشرات الأداء (HUD)" vertex="1">
+          <mxGeometry height="30" width="620" x="20" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="l11" parent="1" style="swimlane;html=1;startSize=28;fillColor=#F7F7F7;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;fontStyle=1;direction=rtl;" value="طبقة الإخراج" vertex="1">
+          <mxGeometry height="70" width="660" x="80" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" parent="l11" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;direction=rtl;align=center;" value="عرض حي  |  تسجيل فيديو  |  لقطات شاشة" vertex="1">
+          <mxGeometry height="30" width="620" x="20" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="l1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;" target="l3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="l3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;" target="l5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="1" source="l5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;" target="l7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" edge="1" parent="1" source="l7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;" target="l9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" edge="1" parent="1" source="l9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;" target="l11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cfg" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;direction=rtl;align=center;" value="ملف الإعدادات المركزي (config)" vertex="1">
+          <mxGeometry height="45" width="660" x="80" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" edge="1" parent="1" source="cfg" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;dashed=1;" target="l1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" edge="1" parent="1" source="cfg" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;dashed=1;" target="l3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e20" edge="1" parent="1" source="cfg" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;dashed=1;" target="l5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e21" edge="1" parent="1" source="cfg" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;dashed=1;" target="l7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e22" edge="1" parent="1" source="cfg" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;dashed=1;" target="l9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e23" edge="1" parent="1" source="cfg" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;dashed=1;" target="l11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=top;fontFamily=Times New Roman;fontSize=11;fontStyle=2;direction=rtl;" value="ملاحظة: يُنفَّذ النظام في حلقة زمنية مستمرة؛ كل إطار يمرّ عبر الطبقات أعلاه." vertex="1">
+          <mxGeometry height="40" width="660" x="80" y="700" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="fig02" name="الشكل (2) — مخطط تدفق الخوارزمية الرئيسية">
+    <mxGraphModel dx="1056" dy="744" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Times New Roman;fontSize=14;fontStyle=1;direction=rtl;" value="مخطط تدفق الخوارزمية الرئيسية للنظام" vertex="1">
+          <mxGeometry height="30" width="620" x="100" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="n_start" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;fontStyle=1;direction=rtl;align=center;" value="البداية" vertex="1">
+          <mxGeometry height="45" width="160" x="330" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="n_init" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;direction=rtl;align=center;" value="تهيئة النظام وقراءة المدخلات" vertex="1">
+          <mxGeometry height="45" width="220" x="300" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="n_open" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;direction=rtl;align=center;" value="فتح مصدر الفيديو" vertex="1">
+          <mxGeometry height="45" width="220" x="300" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="n_read" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;direction=rtl;align=center;" value="قراءة إطار جديد" vertex="1">
+          <mxGeometry height="45" width="220" x="300" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="n_ok" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;direction=rtl;align=center;" value="هل نجحت القراءة؟" vertex="1">
+          <mxGeometry height="70" width="180" x="320" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="n_fail" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;direction=rtl;align=center;" value="معالجة الفشل&#xa;أو إعادة التشغيل" vertex="1">
+          <mxGeometry height="55" width="170" x="600" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="n_det" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;direction=rtl;align=center;" value="اكتشاف الأجسام" vertex="1">
+          <mxGeometry height="45" width="220" x="300" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="n_trk" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;direction=rtl;align=center;" value="تحديث التتبع وربط الهوية" vertex="1">
+          <mxGeometry height="45" width="220" x="300" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="n_vis" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;direction=rtl;align=center;" value="رسم النتائج وعرضها" vertex="1">
+          <mxGeometry height="45" width="220" x="300" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="n_key" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;direction=rtl;align=center;" value="طلب إنهاء؟" vertex="1">
+          <mxGeometry height="70" width="160" x="330" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="n_end" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;fontStyle=1;direction=rtl;align=center;" value="النهاية" vertex="1">
+          <mxGeometry height="45" width="160" x="330" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="n_start" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;" target="n_init">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="n_init" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;" target="n_open">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="n_open" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;" target="n_read">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="n_read" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;" target="n_ok">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="n_ok" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;" target="n_det" value="نعم">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="n_ok" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;" target="n_fail" value="لا">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="n_fail" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;" target="n_read" value="إعادة المحاولة">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="760" y="372" />
+              <mxPoint x="760" y="292" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="n_det" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;" target="n_trk">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="n_trk" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;" target="n_vis">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="n_vis" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;" target="n_key">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="n_key" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;" target="n_end" value="نعم">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="n_key" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;" target="n_read" value="لا">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="120" y="685" />
+              <mxPoint x="120" y="292" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="fig03" name="الشكل (3) — آلية اكتشاف الأجسام">
+    <mxGraphModel dx="760" dy="536" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Times New Roman;fontSize=14;fontStyle=1;direction=rtl;" value="مخطط تدفق آلية اكتشاف الأجسام (مساران بديلان)" vertex="1">
+          <mxGeometry height="30" width="660" x="80" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="d0" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;fontStyle=1;direction=rtl;align=center;" value="إدخال الإطار" vertex="1">
+          <mxGeometry height="45" width="220" x="300" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="d1" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;direction=rtl;align=center;" value="اختيار وضع الاكتشاف" vertex="1">
+          <mxGeometry height="70" width="200" x="310" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="d_yolo" parent="1" style="swimlane;html=1;startSize=28;fillColor=#F7F7F7;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;fontStyle=1;direction=rtl;" value="YOLOv8" vertex="1">
+          <mxGeometry height="280" width="350" x="235" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="dy1" parent="d_yolo" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;direction=rtl;align=center;" value="تحميل النموذج وتنبؤ الأجسام" vertex="1">
+          <mxGeometry height="40" width="310" x="20" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="dy2" parent="d_yolo" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;direction=rtl;align=center;" value="تصفية حسب الثقة والفئات" vertex="1">
+          <mxGeometry height="40" width="310" x="20" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="dy3" parent="d_yolo" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;direction=rtl;align=center;" value="استخراج صناديق الحدود والتصنيف" vertex="1">
+          <mxGeometry height="45" width="310" x="20" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="d2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;fontStyle=1;direction=rtl;align=center;" value="قائمة الاكتشافات الموحّدة" vertex="1">
+          <mxGeometry height="45" width="260" x="280" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="de1" edge="1" parent="1" source="d0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;" target="d1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="de2" edge="1" parent="1" source="d1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;" target="d_yolo" value="YOLO">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="de4" edge="1" parent="1" source="dy1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;" target="dy2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="de5" edge="1" parent="1" source="dy2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;" target="dy3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="de6" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="605.0303030303032" y="345" as="sourcePoint" />
+            <mxPoint x="605.0303030303032" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="de7" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="605.0303030303032" y="405" as="sourcePoint" />
+            <mxPoint x="605.0303030303032" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="de8" edge="1" parent="1" source="dy3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;" target="d2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="fig04" name="الشكل (4) — خوارزمية التتبع">
+    <mxGraphModel dx="864" dy="609" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Times New Roman;fontSize=14;fontStyle=1;direction=rtl;" value="مخطط تدفق خوارزمية التتبع متعدد الأجسام" vertex="1">
+          <mxGeometry height="30" width="640" x="90" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="u9Y6PDqGWyqnpOQK60cA-2" edge="1" parent="1" source="t0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="t2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t0" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;fontStyle=1;direction=rtl;align=center;" value="إدخال اكتشافات الإطار" vertex="1">
+          <mxGeometry height="45" width="220" x="300" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;direction=rtl;align=center;" value="تحليل خصائص كل اكتشاف" vertex="1">
+          <mxGeometry height="45" width="220" x="300" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="t2" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;direction=rtl;align=center;" value="هل توجد مسارات نشطة؟" vertex="1">
+          <mxGeometry height="70" width="200" x="310" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="t3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;direction=rtl;align=center;" value="إنشاء مسارات جديدة" vertex="1">
+          <mxGeometry height="45" width="180" x="80" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="t4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;direction=rtl;align=center;" value="تنبؤ المواقع (Kalman)" vertex="1">
+          <mxGeometry height="45" width="220" x="300" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="t5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;direction=rtl;align=center;" value="بناء مصفوفة التكلفة" vertex="1">
+          <mxGeometry height="45" width="220" x="300" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="t6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;direction=rtl;align=center;" value="الربط الأمثل (Hungarian)" vertex="1">
+          <mxGeometry height="45" width="220" x="300" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="t7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;direction=rtl;align=center;" value="تحديث المسارات المطابقة" vertex="1">
+          <mxGeometry height="45" width="220" x="300" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="t8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;direction=rtl;align=center;" value="معالجة غير المطابقات" vertex="1">
+          <mxGeometry height="45" width="220" x="300" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="t9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;direction=rtl;align=center;" value="حذف المسارات المنتهية" vertex="1">
+          <mxGeometry height="45" width="220" x="300" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="t10" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;fontStyle=1;direction=rtl;align=center;" value="إخراج المسارات النشطة" vertex="1">
+          <mxGeometry height="45" width="220" x="300" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="te1" edge="1" parent="1" source="t0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;" target="t1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="te2" edge="1" parent="1" source="t1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;" target="t2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="te3" edge="1" parent="1" source="t2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;" target="t3" value="لا">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="te4" edge="1" parent="1" source="t2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;" target="t4" value="نعم">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="te5" edge="1" parent="1" source="t3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;" target="t10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="170" y="743" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="te6" edge="1" parent="1" source="t4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;" target="t5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="te7" edge="1" parent="1" source="t5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;" target="t6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="te8" edge="1" parent="1" source="t6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;" target="t7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="te9" edge="1" parent="1" source="t7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;" target="t8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="te10" edge="1" parent="1" source="t8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;" target="t9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="te11" edge="1" parent="1" source="t9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=classic;" target="t10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
