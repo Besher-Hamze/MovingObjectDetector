@@ -5,10 +5,13 @@ Entry point for the Real-Time Irregular Moving Object Detector & Tracker.
 
 Usage
 -----
-    # Webcam
+    # Interactive GUI launcher (camera or video file)
     python main.py
 
-    # Video file
+    # Webcam directly
+    python main.py --source 0
+
+    # Video file directly
     python main.py --source path/to/video.mp4
 
     # Save output
@@ -28,7 +31,6 @@ Keyboard shortcuts (while running)
 
 import argparse
 import time
-import os
 from collections import deque
 from pathlib import Path
 import cv2
@@ -45,8 +47,9 @@ from visualizer import draw_tracks, draw_hud, draw_detections_debug
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description="Real-time irregular object tracker")
-    p.add_argument("--source", default=str(config.CAMERA_SOURCE),
-                   help="Camera index (0, 1 …) or path to video file")
+    p.add_argument("--source", default=None,
+                   help="Camera index (0, 1 …) or path to video file; "
+                        "if omitted, an interactive menu is shown")
     p.add_argument("--save",   action="store_true",
                    help="Save the output video")
     p.add_argument("--debug",  action="store_true",
@@ -56,6 +59,14 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--width",  type=int, default=config.FRAME_WIDTH)
     p.add_argument("--height", type=int, default=config.FRAME_HEIGHT)
     return p.parse_args()
+
+
+def resolve_source(args: argparse.Namespace) -> str | int:
+    if args.source is not None:
+        return int(args.source) if str(args.source).isdigit() else args.source
+    from launcher import run_launcher
+    run_launcher(args)
+    raise SystemExit(0)
 
 
 # ── Video writer helper ───────────────────────────────────────────────────────
@@ -76,11 +87,8 @@ def save_screenshot(frame: np.ndarray, count: int) -> None:
 
 # ── Main loop ─────────────────────────────────────────────────────────────────
 
-def main() -> None:
-    args = parse_args()
-
-    # ── Open video source ─────────────────────────────────────────────────
-    src = int(args.source) if args.source.isdigit() else args.source
+def run_tracker(args: argparse.Namespace, src: str | int) -> None:
+    """Open source, run detection/tracking loop, then clean up."""
     cap = cv2.VideoCapture(src)
     if not cap.isOpened():
         raise RuntimeError(f"Cannot open video source: {src!r}")
@@ -192,6 +200,12 @@ def main() -> None:
         writer.release()
     cv2.destroyAllWindows()
     print(f"[info] finished — processed {frame_count} frames")
+
+
+def main() -> None:
+    args = parse_args()
+    src = resolve_source(args)
+    run_tracker(args, src)
 
 
 if __name__ == "__main__":
